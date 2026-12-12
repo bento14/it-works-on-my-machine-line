@@ -9,11 +9,13 @@ Entry for the Make.fun bounty "It Works on My Machine: One Line Excuse"
 
 ## The line
 
-> because the one env var nobody documented was set by Dave in 2021 — and Dave left in 2022.
+> because I hardcoded my own user ID as the only admin — it works for me, literally only me, as the CEO learned at 9:30.
 
-One line, 90 characters: the excuse right after "it works on my machine",
-when the thing fails everywhere else. It names the exact thing that differed
-(the undocumented env var) and the exact person watching (Dave, 2021/2022).
+One line, 118 characters: the excuse right after "it works on my machine",
+when the thing fails everywhere else. A self-confession, not secondhand
+blame: it names the exact thing that differed (my own user ID hardcoded as
+the only admin), the exact person watching (the CEO), and the exact hour
+it broke (9:30).
 
 ## How it works
 
